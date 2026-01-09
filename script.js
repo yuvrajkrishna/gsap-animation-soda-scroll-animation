@@ -7,9 +7,20 @@ var tl = gsap.timeline({scrollTrigger:{
     pin:true,
 }});
 
+
+
 tl.to(
     ".img",{
         width:"100vw",
         height:"100vh",
     }
 )
+
+gsap.to("a", {
+    y: "-40%",
+    opacity: 1,
+    duration: 5,
+    ease: "power3.out",
+    stagger: 0.2, // optional - ek ek karke
+    delay:1
+});
